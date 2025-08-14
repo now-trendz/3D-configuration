@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anthony Owoniyi - 3D Software Configurator</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9fafb;
+      color: #333;
+    }
+    header {
+      background: white;
+      padding: 2rem 1rem;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    header h1 {
+      font-size: 2rem;
+      margin: 0;
+    }
+    header p {
+      margin: 0.5rem 0;
+      color: #666;
+    }
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .cards {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .card {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    .samples {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .sample-box {
+      background: #e5e7eb;
+      height: 160px;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .sample-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    footer {
+      background: white;
+      padding: 1rem;
+      text-align: center;
+      border-top: 1px solid #ddd;
+      font-size: 0.9rem;
+      color: #666;
+    }
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Anthony Owoniyi</h1>
+    <p>Product Designer / Full-stack Engineer (3D Focus)</p>
+    <p>Creating interactive 3D configurators for immersive customer experiences</p>
+  </header>
+
+  <section>
+    <h2>3D Software Configurator</h2>
+    <p>
+      A browser-based 3D product configurator that enables customers to visualize, 
+      customize, and price products in real-time with photorealistic rendering, rules 
+      validation, and AR previews.
+    </p>
+    <div class="cards">
+      <div class="card">
+        <h3>+32% Conversions</h3>
+        <p>Configurator-assisted purchases increased sales significantly.</p>
+      </div>
+      <div class="card">
+        <h3>Real-time 3D</h3>
+        <p>PBR materials, HDRI lighting, and dynamic parts swapping.</p>
+      </div>
+      <div class="card">
+        <h3>AR Preview</h3>
+        <p>One-click mobile preview in the customer’s environment.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Sample Work</h2>
+    <div class="samples">
+      <div class="sample-box">
+        <img src="images/3D 1.png" alt="3D Product Sample 1">
+      </div>
+      <div class="sample-box">
+        <img src="images/3D 2.png" alt="3D Product Sample 2">
+      </div>
+      <div class="sample-box">
+        <img src="images/3D 3.png" alt="3D Product Sample 3">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Contact: <a href="mailto:adekunleanthony99@gmail.com">adekunleanthony99@gmail.com</a><br/>
+    © <span id="year"></span> Anthony Owoniyi
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
